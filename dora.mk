@@ -40,6 +40,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/nfc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf
 
+# NFC firmware
+PRODUCT_COPY_FILES += \
+    vendor/nxp/NXPNFCC_FW/pn547c2/32-Bit/libpn547_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpn547_fw.so \
+    vendor/nxp/NXPNFCC_FW/pn547c2/64-Bit/libpn547_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpn547_fw.so
+
 # SODP/WLAN firmware (Broadcom BCM4359, kernel-4.9 matching set)
 $(call inherit-product-if-exists, vendor/broadcom/wlan/bcmdhd/firmware/bcm4359/device-bcm-vendor.mk)
 
