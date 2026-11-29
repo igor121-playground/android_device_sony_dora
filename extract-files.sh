@@ -19,6 +19,8 @@ if [ ! -f "${HELPER}" ]; then
     echo "Unable to find helper script at ${HELPER}"
     exit 1
 fi
+mkdir -p "${ANDROID_ROOT}/out/extract-tmp"
+export TMPDIR="${ANDROID_ROOT}/out/extract-tmp"
 source "${HELPER}"
 
 CLEAN_VENDOR=true
