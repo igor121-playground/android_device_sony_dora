@@ -1,0 +1,14 @@
+## Dora-specific vendor blobs (vendor/sony/dora).
+##
+## Audio calibration from the dora vendor image.
+##
+## Format: <path relative to the vendor partition>|<sha1>
+
+# AUDIO
+etc/acdbdata/Bluetooth_cal.acdb|d188eb13379ec050daaf22a09c2cb224764bb94e
+etc/acdbdata/General_cal.acdb|f1c6a7352b45997c491ab0a87cc34deb4df9aa23
+etc/acdbdata/Global_cal.acdb|f06049fe5ae8c7b5529fcee7d8bbd70ef72b9d8a
+etc/acdbdata/Handset_cal.acdb|8279aa5a5d21c5d216810370b35a1dbd29fe139e
+etc/acdbdata/Hdmi_cal.acdb|0a4d2c8413068013c3208d201c6a80d86639d71f
+etc/acdbdata/Headset_cal.acdb|980d0738b70075adf58cf3a736d55d4fd48b23b9
+etc/acdbdata/Speaker_cal.acdb|7c4f51dd36ddaf25cf04f14ba55ab9da2c7b84c3
