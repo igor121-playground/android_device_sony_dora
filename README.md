@@ -112,8 +112,4 @@ from `tone-common/BoardConfigCommon.mk`.
 
 ## Status / known gaps
 
-Working towards a first boot: display, audio, Wi-Fi/BT, storage, USB, lights,
-power HAL, sensors and keymaster are wired up.  Camera, NFC HCI, GNSS and
-telephony/IMS are not enabled yet (their HALs need additional porting work);
-the configuration files and blobs are already in place.
 Display, wifi/bt, storage, usb, lights, powerhal, sensors, keymaster, camera, nfc, gnss, telephony (RIL) works. IMS is missing and last time i tried pulling it from stock i didn't get anywhere.
